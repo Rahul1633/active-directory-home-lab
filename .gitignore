@@ -1,0 +1,50 @@
+# ---- Virtual machine files (huge; never commit) ----
+*.iso
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.vbox
+*.vbox-prev
+*.nvram
+*.vmem
+*.vmsd
+*.vmsn
+*.vmss
+*.vmx
+*.vmxf
+*.sav
+*.pvm
+VirtualBox VMs/
+
+# ---- Secrets / credentials (never commit) ----
+*.pem
+*.key
+*.ppk
+*.pfx
+*.p12
+*.crt
+*.cer
+*.kdbx
+.env
+*.env
+secrets*
+credentials*
+*password*
+*.secret
+unattend.xml
+autounattend.xml
+
+# ---- OS / editor noise ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.tmp
+*.log
+~$*
+.vscode/
+.idea/
