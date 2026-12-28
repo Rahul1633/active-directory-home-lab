@@ -259,25 +259,6 @@ Restart-Service DHCPServer
 
 ---
 
-## What I learned and how it applies to a real job
-
-This lab is the on-ramp to a helpdesk or SOC role because it is the environment those jobs live in:
-
-- **Account and identity management** — creating OUs, users and admin groups in ADUC is the single most common Tier 1 helpdesk task (onboarding, offboarding, password resets, group membership).
-- **DHCP / DNS / "no internet" troubleshooting** — walking a lease from request to gateway to DNS is exactly the fault-finding a helpdesk does daily. The DHCP scope fault above is a real example of that process.
-- **Domain authentication** — understanding how a client authenticates against a DC is the foundation for reading logon events in a SOC. Every `mydomain\user` login here is the same event (Windows Event ID 4624 success / 4625 failure) that a SOC analyst reviews for brute-force and lateral-movement detection.
-- **Least-privilege thinking** — using a separate admin account instead of the built-in Administrator is a habit real environments enforce.
-
----
-
-## Next steps / future improvements
-
-- Apply **Group Policy** (password policy, login banner, mapped drives) to see centralized management in action.
-- Forward Windows event logs to a **SIEM** (Splunk, Microsoft Sentinel or Wazuh) and build a simple failed-logon detection — turns this from a helpdesk lab into a SOC lab.
-- Simulate real **helpdesk tickets** (locked account, expired password, user cannot reach a share) and document the fix for each.
-- Add a **second Domain Controller** for redundancy and to practise replication.
-
----
 
 ## Repository structure
 
